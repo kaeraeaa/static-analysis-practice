@@ -13,7 +13,7 @@ def main() -> None:
     quantity = 4
     total = calculate_total(price, quantity)
 
-    print(f"Total cost: {totla:.2f}")
+    print(f"Total cost: {total:.2f}")
 
 
 if __name__ == "__main__":
